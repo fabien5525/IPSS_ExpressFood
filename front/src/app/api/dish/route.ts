@@ -80,5 +80,4 @@ const POST = async (req: Request) => {
     }
 }
 
-
 export { GET, POST };
