@@ -41,7 +41,7 @@ const LivreurPage = () => {
 
   const fetchUsers = useCallback(async () => {
     const token = getToken();
-    const res = await fetch(`/api/user/`, {
+    const res = await fetch(`/api/user/?is_livreur=false`, {
       method: "GET",
       headers: {
         "Content-Type": "application/json",
