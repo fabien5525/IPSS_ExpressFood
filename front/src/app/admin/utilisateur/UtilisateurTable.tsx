@@ -27,13 +27,7 @@ interface UtilisateurTableProps {
 }
 
 const UtilisateurTable = (props: UtilisateurTableProps) => {
-  const {
-    utilisateurs,
-    limit,
-    setLimit,
-    handleDelete,
-    setEditUser,
-  } = props;
+  const { utilisateurs, limit, setLimit, handleDelete, setEditUser } = props;
 
   const [search, setSearch] = useState("");
 
